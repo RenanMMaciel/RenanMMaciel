@@ -25,8 +25,6 @@ I have experiencie with the following technologies and platforms:
 - TypeScript
 - Git
 - Cypress
-- HTML
-- CSS
 
 I hold these certifications:
 - Cloud Practitioner (AWS)
