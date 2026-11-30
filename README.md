@@ -5,24 +5,26 @@
 ## About
 I am a DevOps professional, in love with the tech area and passionate about solving problems.
 
-I have experiencie with the following technologies and platforms:
-- Kubernetes
-- Docker
-- Terraform
+I have experience with the following technologies and platforms:
 - Amazon Web Services
 - Google Cloud Platform
 - Azure DevOps
 - Cloudflare
+- Kubernetes
+- Docker
+- Terraform
 - GitHub
 - GitLab
 - Prometheus
 - Grafana
 - Datadog
+- Sonarqube
+- Wazuh
 - Rancher
-- Ansible
-- Shell Script
-- JavaScript
 - TypeScript
+- Shell Script
+- Ansible
+- Trivy
 - Git
 - Cypress
 
